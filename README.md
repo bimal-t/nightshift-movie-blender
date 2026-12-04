@@ -167,5 +167,3 @@ The mix is loudness-normalised to −16 LUFS with a peak of −1.2 dBFS.
 - Rendered on **[FXRender](https://fxrender.com)**.
 - Orchestral samples from **[VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE)** by Versilian Studios (CC0).
 - Built with [Blender](https://www.blender.org) 5.3, NumPy, OpenEXR, OpenColorIO, Pedalboard and FFmpeg.
-
-The third short made this way, after *Keep Warm* and *First Snow*.

@@ -571,7 +571,7 @@ def rain_proto(L=0.35, w=0.0012):
 
 
 def build_fall(coll, name, n, box_min, box_max, rmin, rmax, proto, mat, seed=1, spin=0.0, align=None):
-    """n points in a box moved by the animated OffX/Y/Z + wobble, wrapped back into the box (from First Snow).
+    """n points in a box moved by the animated OffX/Y/Z + wobble, wrapped back into the box.
     align: a fixed rotation (euler) for every instance (rain leans with the wind) instead of tumbling."""
     rng = np.random.default_rng(seed)
     bmin, bmax = np.array(box_min, float), np.array(box_max, float)
