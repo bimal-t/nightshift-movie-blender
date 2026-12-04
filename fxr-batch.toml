@@ -1,0 +1,87 @@
+# Night Shift: the fifteen shots, rendered on FXRender.
+# Frame counts match src/film.py (LEN). Comment a [[job]] out to skip that shot.
+# Shots already submitted are skipped on re-run (state in fxr-batch.state.json).
+
+[defaults]
+blender       = "5.3"
+engine        = "cycles"
+output_format = "exr"
+resolution    = [1920, 804]
+fps           = 24
+samples       = 48
+name_template = "s{name}_{frame:04}.{ext}"   # -> s3_0001.exr, what src/final.py reads
+
+[[job]]
+name    = "1"
+source  = "build/shot1.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "2"
+source  = "build/shot2.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "3"
+source  = "build/shot3.blend"
+frames  = "1-72"
+
+[[job]]
+name    = "4"
+source  = "build/shot4.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "5"
+source  = "build/shot5.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "6"
+source  = "build/shot6.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "7"
+source  = "build/shot7.blend"
+frames  = "1-120"
+
+[[job]]
+name    = "8"
+source  = "build/shot8.blend"
+frames  = "1-72"
+
+[[job]]
+name    = "9"
+source  = "build/shot9.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "10"
+source  = "build/shot10.blend"
+frames  = "1-120"
+
+[[job]]
+name    = "11"
+source  = "build/shot11.blend"
+frames  = "1-72"
+
+[[job]]
+name    = "12"
+source  = "build/shot12.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "13"
+source  = "build/shot13.blend"
+frames  = "1-120"
+
+[[job]]
+name    = "14"
+source  = "build/shot14.blend"
+frames  = "1-96"
+
+[[job]]
+name    = "15"
+source  = "build/shot15.blend"
+frames  = "1-96"
